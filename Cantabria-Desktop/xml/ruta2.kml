@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Parque Geológico Costa Quebrada</name>
+    <Placemark>
+      <name>Parque Geológico Costa Quebrada</name>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -3.896752,43.473528,10.0
+          -3.896752,43.473528,10.0
+          -3.905102,43.471201,45.0
+          -3.910542,43.469501,5.0
+          -3.921105,43.468112,25.0
+          -3.940501,43.456201,2.0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

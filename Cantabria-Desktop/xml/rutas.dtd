@@ -1,0 +1,46 @@
+<!ELEMENT rutas (ruta+)>
+<!ATTLIST rutas
+    xmlns CDATA #IMPLIED
+    xmlns:xsi CDATA #IMPLIED
+    xsi:schemaLocation CDATA #IMPLIED
+>
+<!ELEMENT ruta (nombre, tipo, transporte, fecha?, hora?, duracion, agencia, descripcion, adecuada_para, lugar_inicio, direccion_inicio, coordenadas_inicio, referencias, recomendacion, hitos, planimetria?, altimetria?)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT transporte (#PCDATA)>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT hora (#PCDATA)>
+<!ELEMENT duracion (#PCDATA)>
+<!ELEMENT agencia (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT adecuada_para (#PCDATA)>
+<!ELEMENT lugar_inicio (#PCDATA)>
+<!ELEMENT direccion_inicio (#PCDATA)>
+
+<!ELEMENT coordenadas_inicio (longitud, latitud, altitud)>
+<!ELEMENT longitud (#PCDATA)>
+<!ELEMENT latitud (#PCDATA)>
+<!ELEMENT altitud (#PCDATA)>
+
+<!ELEMENT referencias (referencia, referencia, referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT recomendacion (#PCDATA)>
+
+<!ELEMENT hitos (hito, hito, hito, hito, hito+)>
+<!ELEMENT hito (nombre, descripcion, coordenadas, distancia_anterior, galeria_fotografias, galeria_videos?)>
+<!ELEMENT coordenadas (longitud, latitud, altitud)>
+
+<!ELEMENT distancia_anterior (#PCDATA)>
+<!ATTLIST distancia_anterior
+    unidades CDATA #REQUIRED
+>
+
+<!ELEMENT galeria_fotografias (fotografia, fotografia?, fotografia?, fotografia?, fotografia?)>
+<!ELEMENT fotografia (#PCDATA)>
+
+<!ELEMENT galeria_videos (video?, video?, video?)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT planimetria (#PCDATA)>
+<!ELEMENT altimetria (#PCDATA)>

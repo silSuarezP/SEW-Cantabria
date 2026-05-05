@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" 
+    targetNamespace="http://www.turismocantabria.es/rutas" 
+    xmlns="http://www.turismocantabria.es/rutas" 
+    elementFormDefault="qualified">
+
+    <xs:element name="rutas">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="ruta" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="nombre" type="xs:string" />
+                            <xs:element name="tipo" type="xs:string" />
+                            <xs:element name="transporte" type="xs:string" />
+                            <xs:element name="fecha" type="xs:date" minOccurs="0" />
+                            <xs:element name="hora" type="xs:time" minOccurs="0" />
+                            <xs:element name="duracion" type="xs:string" />
+                            <xs:element name="agencia" type="xs:string" />
+                            <xs:element name="descripcion" type="xs:string" />
+                            <xs:element name="adecuada_para" type="xs:string" />
+                            <xs:element name="lugar_inicio" type="xs:string" />
+                            <xs:element name="direccion_inicio" type="xs:string" />
+                            
+                            <xs:element name="coordenadas_inicio">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="longitud" type="coordenadaExtrema" />
+                                        <xs:element name="latitud" type="coordenada" />
+                                        <xs:element name="altitud" type="xs:double" />
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+
+                            <xs:element name="referencias">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="referencia" type="xs:anyURI" minOccurs="3" maxOccurs="unbounded" />
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+
+                            <xs:element name="recomendacion">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:integer">
+                                        <xs:minInclusive value="0"/>
+                                        <xs:maxInclusive value="10"/>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+
+                            <xs:element name="hitos">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="hito" minOccurs="5" maxOccurs="unbounded">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="nombre" type="xs:string" />
+                                                    <xs:element name="descripcion" type="xs:string" />
+                                                    
+                                                    <xs:element name="coordenadas">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="longitud" type="coordenadaExtrema" />
+                                                                <xs:element name="latitud" type="coordenada" />
+                                                                <xs:element name="altitud" type="xs:double" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    
+                                                    <xs:element name="distancia_anterior">
+                                                        <xs:complexType>
+                                                            <xs:simpleContent>
+                                                                <xs:extension base="xs:double">
+                                                                    <xs:attribute name="unidades" type="xs:string" use="required" />
+                                                                </xs:extension>
+                                                            </xs:simpleContent>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    
+                                                    <xs:element name="galeria_fotografias">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="fotografia" type="xs:string" minOccurs="1" maxOccurs="5" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+
+                                                    <xs:element name="galeria_videos" minOccurs="0">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="video" type="xs:string" minOccurs="0" maxOccurs="3" />
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            
+                            <xs:element name="planimetria" type="xs:string" minOccurs="0"/>
+                            <xs:element name="altimetria" type="xs:string" minOccurs="0"/>
+
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:simpleType name="coordenada">
+        <xs:restriction base="xs:double">
+            <xs:minInclusive value="-90.0" />
+            <xs:maxInclusive value="90.0" />
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="coordenadaExtrema">
+        <xs:restriction base="xs:double">
+            <xs:minInclusive value="-180.0" />
+            <xs:maxInclusive value="180.0" />
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>

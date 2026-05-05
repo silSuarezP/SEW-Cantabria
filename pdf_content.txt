@@ -1,0 +1,553 @@
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Software y estándares para la Web  
+PROYECTO CONVOCATORIA EXTRAORDINARIA 
+2025/2026   
+VERSIÓN 1. 1 (09/02/2026 ) 
+ Grado en 
+Ingeniería 
+Informática 
+del Software  
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 1 de 14 
+ Contenido  
+Temática  ................................ ................................ ................................ ................................ ........  2 
+Estructura de archivos del proyecto  ................................ ................................ .............................  2 
+Menú de navegación del proyecto  ................................ ................................ ................................  3 
+Usabilidad en el Proyecto  ................................ ................................ ................................ ..............  3 
+HTML  ................................ ................................ ................................ ................................ .............  4 
+CSS ................................ ................................ ................................ ................................ .................  5 
+Advertencias CSS  ................................ ................................ ................................ .......................  5 
+XML ................................ ................................ ................................ ................................ ................  6 
+Computación en el cliente  ................................ ................................ ................................ ............  8 
+Computación en el servidor  ................................ ................................ ................................ ..........  9 
+Pruebas obligatorias  ................................ ................................ ................................ ....................  10 
+Pruebas de funcionamiento y funcionalidad.  ................................ ................................ .........  10 
+Cumplimiento de los estándares tanto del código estático como dinámico.  .........................  10 
+Pruebas de Usabilidad.  ................................ ................................ ................................ ............  10 
+Pruebas de Adaptabilidad.  ................................ ................................ ................................ ...... 11 
+Pruebas de Accesibilidad.  ................................ ................................ ................................ ........  11 
+Pruebas de despliegue en la nube.  ................................ ................................ .........................  12 
+Documentación del Proyecto  ................................ ................................ ................................ ...... 12 
+Entrega del proyecto  ................................ ................................ ................................ ...................  12 
+Importante  ................................ ................................ ................................ ................................ .. 13 
+Anexo 1. Listado de las 50 Provincias de España  ................................ ................................ ........  14 
+ 
+ 
+ 
+ VERSIONES   
+1.0 ( 04/02/2026 ) – Versión inicial del documento   
+1.1 (09/02/2026) – Añadido nombre del proyecto y orden del menú de navegación     
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 2 de 14 
+ El proyecto de la convoc atoria extraordinaria será u n proyecto web completo de  la temática 
+propuesta  (no se admiten ejercicios/módulos independientes  o de otra temática ) y con la 
+estructura especificada .  
+El proyecto se compone de código , pruebas  y documentación,  la entrega parcial del proyecto 
+tendrá la consideración de No presentado.  
+Temática  
+Se realizará un sitio Web sobre los recursos turísticos de una provincia  de España .  
+El estudiante deberá identificar la provincia que le corresponde en función de  todos los dígitos  
+de su UO  con la fórmula siguiente:  
+CÓDIGO  = X MÓDULO 50 + 1 
+siendo X son todos los dígitos del UO y el CÓDIGO  de la clasificación de las provincias del Anexo 
+1. La realización del proyecto sobre una provincia incorrecta tendrá la consideración de No 
+presentado.  
+Estructura de archivos del proyecto  
+Como propuesta , el nombre del proyecto puede ser “NombreProvincia -Desktop”   
+  
+
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 3 de 14 
+ Donde:  
+- Carpeta “estilo ” contendrá  las hojas de estilo “estilo.css” y “layout.css”  
+- La carpeta “js” contendrá los archivos JavaScript  
+- La carpeta “multimedia ” contendrá todos los archivos multimedia del proyecto 
+(imágenes, videos y audios) . Opcionalmente, puede crearse  subcarpetas por tipo de 
+archivo.   
+o No se permiten enlaces a imágenes, vídeos o audios de sitios web externos o 
+almacenados en OneDrive  u otros sistemas en la nube  
+- La carpeta “php” contendrá los archivos php , el archivo .sql con las sentencias de 
+creación de la base de datos, y archivo .csv con datos de ejemplo para las tablas.   
+- La carpeta “xml” contendrá los archivos de Tecnologías XML , incluidos los archivos 
+Python (py)  
+Menú de navegación del proyecto  
+Todos los documentos del sitio web del proyecto deben  tener un menú de navegación estático 
+que muestre las opciones para el acc eso a los recursos turísticos de la provincia .  
+El menú de navegación debe aparecer en todas las páginas del proyecto , y en cada documento , 
+se debe indicar el elemento activo del menú, para lo que está permitido la utilización de l atributo  
+class en HTML y el selector de clase en CSS.  
+Las opciones del menú de navegación  deben ser iguales en todos los documentos  y deben 
+aparecer en el siguiente orden : 
+• Inicio  página principal  enlaza el documento index.html   
+• Gastronomía  enlaza el documento gastronomia.html  
+• Rutas  enlaza el documento rutas.html  
+• Meteorología  enlaza el documento meteorologia.html  
+• Juego  enlaza el documento juego.html  
+• Reservas  enlaza el archivo reservas.php  
+• Ayuda  enlaza el documento ayuda.html  
+En cada  documento se debe indicar el elemento activo del menú de navegación , por ejemplo 
+utilizando el atributo class=”activo”. El selector del atributo class=“activo” puede ser utilizado 
+en CSS (.activo) para aplicar estilo a la opción del menú activo en cada momento.  
+Usabilidad en el Proyecto  
+En todos los documentos , excepto en la página principal del proyecto (index.html),  se debe n 
+incorporar las migas de navegación  correspondientes y situarlas en la parte superior de cada 
+documento, debajo del menú de navegación.  El estilo de las migas de navegación debe seguir 
+las recomendaciones del libro “No me hagas pensar”  y ser establecido en la CSS estilo.css. S e 
+deben  utiliza r selectores específicos (no pueden utilizarse selectores de id con #, ni selectores 
+de class  con . ) para aplicar estilo a las migas de navegación.  
+En todos los documentos, se debe especificar para el encabezado principal (h1) un enlace a la 
+página principal del proyecto (index.html).   
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 4 de 14 
+ HTML  
+Todos los documentos  (estáticos y generados) que componen el proyecto deben cumplir el 
+estándar HTML5 , con una correcta estructuración de los contenidos y el marcado semántico 
+correcto.   
+Se van a crear 2 documentos estáticos en HTML: gastronomía  y ayuda.  
+El documento denominado “ gastronomia.html ” que será enlazado desde la opción del menú de 
+navegación “ Gastronomía ”.  
+Este documento debe mostrar  información rela tiva a la gastronomía típica de la provincia . Debe 
+tener al menos  los siguientes elementos HTML:  
+• Lista ordenada con al menos 3 elementos  
+• Lista no ordenada con al menos 3 elementos  
+o Uno de los elementos de la lista debe tener una lista anidada, pudiendo ser 
+ordenada o no ordenada  
+• Lista de definición con al menos 3 elementos  
+• Tabla  accesible  y adaptable  de 2 columnas y 4 filas de datos . Para hacer la tabla accesible 
+se deben utilizar los atributos “id”, “for” y “scope”.  
+• Recursos multimedia:  
+o Al menos una imagen adaptable  y accesible  
+o Al menos un  vídeo adaptable y accesible servido con al menos 2 formatos 
+diferentes. No es obligatorio poner subtítulos  
+o Opcionalmente  un audio  adaptable y accesible servido con al menos 2 formatos 
+diferentes. No es obligatorio poner subtítulos  
+El documento denominado “ ayuda.html ” será enlazado desde la opción del menú de navegación 
+“Ayuda ”. Este documento contendrá la inform ación para ayudar al usuario a manejar el sitio 
+web con información sobre cada una de las opciones del menú y la funcionalidad creada. Este 
+documento es necesario para las pruebas de usabilidad.  
+Para asegurar una correcta estructuración del contenido y mejorar tanto la accesibilidad como 
+el posicionamiento del Proyecto, se debe n incorporar elementos semánticos  de HTML5 , como 
+<header>, <nav>, <main>, < section>, <article> o <footer> en los documentos HTML , tanto los 
+estáticos como los generados dinámicamente.  
+Se recomienda  unificar la estructura de todas las páginas y mantener un patrón estructural 
+común en los documentos que componen el proyecto , aplicando de forma consistente los 
+elementos semánticos de HTML5 para asegurar una jerarquía lógica del DOM, mejorar la 
+accesibilidad y facilitar el mantenimiento del código.  
+ 
+  
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 5 de 14 
+ CSS 
+Las hojas de estilo deben ser aplicadas a todos los documentos que componen el sitio web.  
+La definición de selectores  debe ser  correcta y óptima , está prohibido el uso de ID y class  como 
+selectores  en las hojas  de estilo  salvo en las excepciones especificadas.  
+Todos los selectores de las hojas de estilo deben ir p recedidos por su especificidad como un 
+comentario .  
+Se deben añadir comentarios en las reglas de las hojas de estilo, justificando las advertencias del 
+validador de CSS del W3C, en concreto, la herencia de colores (indicando de donde se hereda) y 
+las redefiniciones de las propiedades , véase apartado “Advertencias CSS ”  
+Se debe garantizar la adaptabilidad del sitio web.    
+Se deben crear únicamente  2 hojas de estilo : 
+- estilo.css :  debe contener las características generales de estilo que se aplican a los elementos 
+HTML de los documentos del sitio web.   
+Se debe tener en cuenta la herencia de las propiedades para realizar una correcta definición de 
+la hoja de estilo.  
+- layout.css  con las propiedades necesarias para la implementación  del posicionamiento y  la 
+maquetación de los elementos HTML de todos los documentos que componen el sitio web , 
+garantizando la adaptabilidad de los contenidos a través de la utilización de media queries.  
+Para la maquetación y posicionamiento s olo se permite el uso de los m ódulos de CSS : [CSS -
+Flexible Box Layout] , [CSS -Grid layout]  y [CSS - CSS Multi -column Layout] .  
+Advertencias CSS  
+Las hojas de estilo deben cumplir el estándar CSS3 sin errores ni advertencias.  Hay 2 tipos de 
+advertencias que están permitidas si y solo si están justificadas y documentadas  en el código  
+de las hojas de estilo, mediante comentarios , que son:  
+- Advertencias de la herencia de colores: Para garantizar que se cumple el correcto 
+contraste de los colores para el nivel de accesibilidad AAA, en el archivo CSS, en la línea  
+donde se produce la advertencia debe indicarse mediante un comentario de donde se 
+hereda el color  (de fondo o de primer plano)  que provoca la advertencia , garantizando 
+que el nivel de contraste de los colores heredados es correcto.  
+- Advertencias por redefinición de propiedades : solo se permiten las derivadas del uso de 
+media queries ; en la línea donde se produce la advertencia debe indicarse mediante un 
+comentario  que está  provocada por la redefinición en la media querie de la propiedad 
+afectada.   
+El resto de las advertencias  que puedan producirse en las hojas de estilo deben ser corregid as 
+siempre , indican posibles deficiencias en la aplicación de las propiedades de l a hoja de estilo que 
+pueden provocar problemas en la visualización del sitio web.   
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 6 de 14 
+ XML 
+Debe diseñarse  un archivo XML , de complejidad similar a las prácticas de la convocatoria 
+ordinaria.   
+• Deberá contener validadores DTD y Schema . El Schema debe validar tipos de datos y será 
+generado a partir del DTD.  
+• Se utilizará el lenguaje Python exclusivamente, para generar los archivos KML  (planimetría)  
+y SVG (altimetría) a partir de un archivo XML . 
+• El KML de cada ruta se deben visualizar en el HTML como un mapa  
+• El SVG de cada ruta se deben visualizar en el HTML como  un elemento gráfico   
+• Deberá traducirse a HTML usando ECMAScript y jQuery, para crear el archivo “rutas.html”  
+que será enlazado desde la opción del menú de navegación “ Rutas ”.  
+• No está permitido la utilización de transformaciones XSLT por problemas de seguridad . 
+• No está permitido la utilización de lenguajes diferentes a los especificados   
+Se debe construir un archivo XML (rutas.xml ) con 3 o más rutas  por la provincia  a pie , en bicicleta 
+u otro medio de transporte con paradas en l os principales atractivos turísticos.  
+El documento denominado “ rutas .html ” enlazado desde la opción del menú de navegación 
+“Rutas ”, cargará el archivo  rutas.xml  desde la máquina local  (véase el apartado de Computación 
+en el Cliente) . 
+  
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 7 de 14 
+ El archivo XML  debe tener los siguientes elementos o atributos , para cada ruta : 
+• Nombre de la ruta turística (por ejemplo “Ruta de los molinos”)  
+• Tipo de ruta (por ejemplo “Arquitectura y monumentos”, “Gastronómica”, “Paisajística”, 
+“Mixta tapas y monumentos”, “Escalada”, “Senderismo”, etc.)  
+• Medio de transporte (por ejemplo “A pie”, “Bicicleta” , etc ) 
+• Fecha de inicio de la ruta (elemento o atributo marcado como opcional)  
+• Hora de inicio de la ruta (elemento o atributo marcado como opcional)  
+• Tiempo de duración de la ruta (por ejemplo “2 horas”, “3 días”, “2 semanas”)  
+• Agencia que gestiona la ruta (por ejemplo “Sin agencia”, “Natur aTur ”)  
+• Descripción de la ruta (elemento que contiene texto)  
+• Personas adecuadas para la ruta (por ejemplo “Se puede ir con niños”, “Personas en buena 
+forma física”, “tercera edad”, etc.)  
+• Lugar de inicio de la ruta (por ejemplo “Plaza del ayuntamiento”)  
+• Dirección de inicio de la ruta (por ejemplo “calle mayor ”) 
+• Coordenadas geográficas de inicio de la ruta: longitud, latitud y altitud  
+• Referencias y bibliografía con información de la ruta (mínimo 3)  
+– Referencia 1: por ejemplo  https://turismo.santander.es/   
+– Referencia 2: por ejemplo https://es.wikipedia.org/wiki/Playas_del_Sardinero   
+– Referencia 3. etc.  
+• Recomendación de la ruta de 0 a 10 (por ejemplo “7”)  
+• Hitos de la ruta con algún tipo de atractivo turístico ( mínimo 5 hitos  por ruta ):  
+– Nombre del h ito 
+– Descripción del hito 
+– Coordenadas geográficas del hito: longitud, latitud, altitud  
+– Distancia desde el hito anterior (las unidades se expresarán como atributos)  
+– Galería de fotografías del hito (mínimo 1, máximo 5)  
+ Fotografía 1: Por ejemplo Monumento.jpg  
+ Fotografía 2: Por ejemplo Panorama.jpg  
+ Fotografía 3: etc…  
+– Galería de vídeos del hito (opcional). Mínimo 0 y máximo 3.  
+ Video 1: Por ejemplo Paisaje360.mpeg  
+ Video 2: Por ejemplo Modelo3D.mpeg  
+ Video 3: etc. ” 
+• Planimetría de la ruta usando el archivo KML generado con Python denominado 
+“planimetria.kml”.  
+• Altimetría de la ruta usando el archivo SVG generado con Python denominado 
+“altimetria.svg”. En el archivo SVG deberá mostrarse la altimetría de la ruta con referencias 
+a la escala horizontal y vertical en metros. Debe ser una poli -línea cerrada.  
+  
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 8 de 14 
+ Computación en el cliente   
+• Deberá usar se obligatoriamente el paradigma de orientación a objetos  en ECMAScript . No 
+se admitirá el paradigma procedimental  ni otros paradigmas soportados por ECMAScript .  
+• No se pueden utilizar  bibliotecas externas (a excepción de jQuery ) 
+• Deberá usar se jQuery  obligatoriamente encapsulado dentro clases , objetos y métodos para 
+mantener el paradigma de orientación a objetos.  
+• Se valorarán positivamente las buenas prácticas de programación  y código limpio  
+En la  página principal del proyecto , index.html , deberá utilizar ECMAScript y la biblioteca jQuery 
+para :  
+• Carrusel de fotos: un mínimo de 5 fotos con los principales recursos turísticos de la 
+provincia . 
+o Una de las imágenes del carrusel debe ser el m apa de situación  de la provincia  
+o Las imágenes son archivos locales ubicados en la carpeta “multimedia”  
+• Sección de noticias sobre la provincia : consumiendo Servicios Web  
+En la opción de “ Meteorología ” del menú de navegación , meteorologi a.html , deberán  
+consumirse Servicios Web utilizando la biblioteca jQuery para : 
+• Mostrar la información meteorológica en tiempo real relativa a la capital de la provincia . 
+• Mostrar las previsiones meteorológicas para los próximos 7 días  en el mismo lugar que 
+el punto anterior.  
+En la opción de “ Juego ” del menú de navegación , juego.html , deberá  desarrollarse en 
+ECMAScript puro un juego de 10 preguntas de tipo test  con el objetivo de conocer la experiencia 
+de usuario con el proyecto desarrollado :  
+• Cada pregunta con 5 opciones de respuesta y una sola respuesta correcta.  
+• Las preguntas versarán únicamente  sobre información contenida en el sitio web del 
+proyecto.  
+• Se obtendrá una calificación de 0 a 10 en función del número de respuestas acertadas 
+(1 punto) o falladas (0 puntos).  
+• Es obligatorio que el jugador responda todas las preguntas.  
+• Al finalizar el juego, s e debe mostrar la puntuación obtenida al jugador  
+En la opción de “ Rutas ” del menú de navegación, rutas .html , deberá desarrollarse en 
+ECMAScript puro  y con la biblioteca jQuery , para cada una de las tres (o más) rutas :  
+• Carga y vi sualización de la información completa de la ruta mediante la carga de  la 
+información contenida en e l archivo “rutas.xml”  
+• Carga y visualización de  la planimetría de la ruta (archivo kml)  sobre  una aplicación de 
+cartografía (por ejemplo,  Google  Maps, OpenLayers , OpenStreetMap ,…) 
+o Se puede  utilizar el bloque anónimo div para la representación de los mapas 
+dinámicos. Se permite el uso del selector div en los estilos de CSS asociados a 
+los mapas dinámicos.  
+o Está prohibido utilizar el API Key personal de los profesores que aparece en los 
+ejemplos y ejercicios proporcionados.  
+• Carga y visualización de la altimetría de la ruta (archivo svg)  señalando los principales 
+hitos de la ruta  con cadenas de texto  (horizontales y verticales) .   
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 9 de 14 
+ Computación en el servidor   
+La computación en el servidor con PHP se utilizará para la creación y gestión de una  Base de 
+Datos  usando obligatoriamente MySQL o MariaDB.  
+La base de datos  debe tener un mínimo de 5 tablas relacionadas y normalizada s, y deberá 
+entregarse la descripción detallada de las tablas y el diagrama E -R en la Documentación del 
+proyecto .  
+• Deberá usarse obligatoriamente el paradigma de orientación a objetos en PHP. No se 
+admitirá el paradigma procedimental ni otros paradigmas soportados por PHP.  
+• Deberá usar se el sistema de gestión de bases de datos en el servidor  
+• No se pueden usar bibliotecas externas  
+El usuario y contraseña  de la Base de Datos MySQL o MariaDB debe n ser:  
+--- Usuario:  DBUSER202 6 
+--- Password : DBPWD202 6 
+Además de los archivos .php, s e deben crear  en la carpeta “php” los archivos:  
+• Archivo .sql con las sentencias de creación de la base de datos.  
+• Archivo s .csv con datos  de las diferentes tablas que son necesarios para inicializar la base de 
+datos   
+El objetivo es simular en PHP una central de reservas de los recursos turísticos . Se deben 
+desarrollar los siguientes apartados de forma obligatoria:  
+• Registro de usuarios: mediante un formulario se debe permitir al usuario registrarse en 
+la base de datos.  
+• Recursos turísticos: información sobre los diferentes recursos turísticos que se pueden 
+reservar indicando  para cada uno:  
+o Límites de ocupación . Número de plazas del recurso turístico.  
+o Fecha y hora  de inicio y fin alización del recurso turístico .   
+o Precio de l recurso turístico . 
+o Breve descripción de l recurso turístico . 
+• Reserva de recurso turístico :  
+o El usuario debe estar registrado para realizar una reserva.  
+o El usuario puede elegir el recurso turístico que desea reservar . 
+o Se generará un presupuesto del recurso turístico . 
+o Se confirmará la realización  de la reserva .  
+• Consulta de los recursos turísticos reservados  
+o Se generará un listado de l as reservas de lo s recursos turísticos del usuario . 
+• Anulación de los recursos turísticos reservados:  
+o Se permitirá anular reservas de los recursos turísticos del usuario .  
+Los recursos turísticos pueden ser de diferentes tipos: museos, rutas, restaurantes, hoteles, etc. 
+Es necesario tener un mínimo de 5 recursos turísticos . 
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 10 de 14 
+ Pruebas obligatorias  
+Las pruebas que debe n realizarse sobre el proyecto son:  
+• Pruebas de funcionamiento y funcionalidad.   
+• Cumplimiento de los estándares tanto del código estático como dinámico.  
+• Pruebas de Usabilidad.  
+• Pruebas de Adaptabilidad.  
+• Pruebas de Accesibilidad.  
+• Pruebas de despliegue en la nube.  
+Pruebas de funcionamiento y funcionalidad.   
+Se debe comprobar que se cumplen todos los requisitos de funcionamiento y funcionalidad del 
+Proyecto.  
+Cumplimiento de los estándares tanto del código estático como dinámico.  
+Validación del cumplimiento del estándar HTML5 sin errores ni advertencias , mediante el 
+validador del W3C  
+- Código estático (archivos html)  comprobados mediante la opción en el validador de 
+carga de archivos  locales.  
+- El código html generado en computación web y tecnologías XML  comprobados  
+mediante la opción en el validador de pegar el código generado obtenido del inspector 
+del agente de usuario  añadiendo en el validador la sentencia  Doctype  
+- Los documentos que incluyan mapas de los diferentes proveedores de cartografía 
+pueden tener errores de marcado HTML por la propia estructura de los mapas. Estos 
+errores están permitidos, pero deben justificarse en la documentación . 
+Validación del cumplimiento del estándar CSS3 sin errores ni advertencias , mediante el 
+validador del W3C  
+- Se debe activar siempre la opción “Todas las advertencias”  
+- Las advertencias permitidas (herencia de colores y redefiniciones provocadas por el uso 
+de media queries) deben controlarse y documentarse según se especifica en el 
+apartado de CSS “ Advertencias CSS”)  
+Pruebas de Usabilidad.  
+Se deben realizar las pruebas de Usabilidad del Proyecto, serán  entregadas en el Documentación 
+del Proyecto.  
+Las características de las pruebas de usabilidad a desarrollar son:  
+• Al menos 12 personas diferentes, indicando su edad, género y nivel de destreza en el uso de 
+ordenador (de 0 a 10), en 3 tandas de 4 personas.  
+o No deben identificarse con nombre y apellidos para respetar la protección de datos 
+de carácter personal. Se identificarán con un código “id”.  
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 11 de 14 
+ o En cada tanda una de las personas debe tener nivel de destreza 10 (ingeniero/a 
+informático o estudiante de ingeniería informática) que garantizará la perfecta 
+funcionalidad y los tiempos mínimos de las pruebas de usabilidad.  
+• Las pruebas se pueden realizar online o presencialmente.  
+• Se deben guardar los tiempos (en segundos) que tarda cada usuario en realizar cada tarea.  
+• Se deben documentar las reacciones y comentarios de cada usuario en el uso del proyecto.  
+• Entre las tandas se debe especificar en  el apartado de “Pruebas de usabilidad” de la 
+documentación del proyecto, los  cambios realizados para mejorar la usabilidad.  
+• En cada tanda se deben realizar las pruebas en 3 dispositivos: ordenador, tableta y móvil .  
+o A cada usuario no informático (nivel de destreza menor de 10) se le asignará un 
+único dispositivo para realizar la prueba de usabilidad.  
+o El usuario informático (nivel de destreza 10) debe realizar la prueba de usabilidad 
+en los tres dispositivos.  
+• Los resultados de las pruebas de usabilidad se guardarán en una hoja de cálculo, una fila por 
+usuario y en columnas cada una de las pruebas.  
+o La hoja de cálculo debe ser entregada en el campus virtual  
+• Con los datos de la hoja de cálculo se harán estadísticas y gráficas con el objetivo  de observar 
+la mejora de la usabilidad según avanzan las tandas que deben ser documentadas en el 
+apartado de “Pruebas de usabilidad” de la documentación del proyecto , siguiendo lo 
+establecido en el Seminario "Pruebas de Usabilidad" . 
+• Las tareas que debe  realizar cada persona son:  
+o TAREA1:  Jugar al juego desarrollado.  
+o TAREA2:  El usuario debe encontrar la información sobre el tiempo de duración de 
+la ruta turística de su interés.  
+o TAREA3:  Hacer una reserva de actividades turísticas durante una semana y obtener 
+el presupuesto.  
+Pruebas de Adaptabilidad.  
+Se debe garantizar la adaptabilidad y realizar su verificación para todos los documentos que 
+componen el proyecto  mediante  pruebas de visualización  en ordenador, tableta y móvil.  
+Se pueden utilizar diferentes herramientas de visualización del Proyecto en diferentes 
+dispositivos y resoluciones.  
+Pruebas de Accesibilidad.  
+Se deben realizar p ruebas de accesibilidad utilizando dos herramientas , Wave y aChecker , 
+garantizando no tener errores de accesibilidad de “ verificación automática ” para el nivel AAA.  
+- No pueden existir advertencias de contraste de colores  
+- Los warnings/advertencias generales de las herramientas están permitidos , dado que 
+proporcionan  información para la realización de una auditoría de accesibilidad  manual .  
+- Los documentos que incluyan mapas de los diferentes proveedores de cartografía 
+pueden tener errores de accesibilidad por la propia estructura de los mapas. Estos 
+errores están permitidos, pero deben justificarse en la documentación . 
+La revisión de la accesibilidad  debe realizarse sobre todos los documentos HTML estáticos y 
+generados.   
+ 
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 12 de 14 
+ Pruebas de despliegue en la nube.  
+Se debe realizar el despliegue del proyecto completo en la nub e y debe documentarse en el 
+apartado “Despliegue en la nube” de la Documentación del Proyecto todos los pasos seguidos:  
+- Creación y configuración de la máquina virtual  
+- Creación y configuración de la BBDD  
+- Despliegue del Proyecto en la nube  
+- Comprobación del funcionamiento  del despliegue del proyecto en la nube : con capturas 
+de pantalla que demuestren que se ha desplegado el proyecto completo en la nube . Es 
+muy importante que en las capturas se visualice la IP de la Máquina Virtual en la nube.   
+Documentación  del Proyecto  
+La documentación del proyecto debe incluir los siguientes apartados:  
+• Portada  que contengan información del estudiante : nombre, apellidos, UO.  
+• Tabla de conte nidos del documento  
+• Apartado “ Información del desarrollo del Proyecto ” en el que, de forma resumida , se 
+indique información relativa al desarrollo del proyecto realizado : 
+o Provincia  asignada  
+o Comentarios relativos al desarrollo del proyecto : decisiones adoptadas, 
+dificultades encontradas, etc.  
+• Apartado “ Base de Datos ” con la descripción de las tablas y el Diagrama Entidad – 
+Relación  de la base de datos desarrollada  en el apartado de Computación web.  
+• Apartado “ Pruebas de usabilidad ” con la documentación detallada de las pruebas de 
+usabilidad desarrolladas.  
+• Apartado “ Despliegue en la nube ” con la documentación detallada del proceso de las 
+pruebas de despliegue en la nube realizado.  
+Entrega de l proyecto  
+El proyecto se compone de código , pruebas  y documentación . La entrega del proyecto se ha 
+divido en tres tareas en el campus virtual por la limitación de 90MB  establecido en el mismo:  
+- “UOXXXXX -Codigo .zip” con el contenido completo del  código del  proyecto desarrollado 
+en la c arpeta “Proyecto” con la estructura especificada  en el apartado “Estructura de 
+archivos del proyecto”:  
+o Todos los documentos HTML  
+o Las dos hojas de estilo CSS  
+o Todos los recursos multimedia (imágenes, videos y audios)  
+o Todos los archivos de Tecnologías XML, incluidos los archivos Python (py)  
+o Todos los archivos js  
+o Todos los archivos php , csv y sql  
+- “UOXXXXX -Documentación .pdf” con el contenido en formato PDF especificado en el 
+apartado “Documentación del Proyecto” .  
+- “UOXXXXX -Usabilidad .xlsx” con la hoja de cálculo creada en el desarrollo de las pruebas 
+de usabilidad.  
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 13 de 14 
+ Importante  
+Se deben tener en cuenta las siguientes consideraciones:  
+- Se deben cumplir las pautas y normas de la asignatura, el no cumplimiento de estas 
+invalidará el proyecto presentado.  
+- Tamaño máximo de cada  uno de los archivos  en el campus virtual es de 90MB . Es 
+responsabilidad del estudiante que el contenido de las entregas se adapte a ese tamaño.  
+- Todos los recursos multimedia utilizados deben estar en la carpeta Proyecto , no se 
+admiten enlaces a OneDrive  u otros sistemas en la nube .  
+Se considerarán como “ No Entregado s” los trabajos que : 
+- no cumplan el formato de entrega y el nombrado de los archivos y el contenido.   
+- realicen la entrega parcial del proyecto  o de la documentación  
+- los archivos que estén protegidos con contraseña  o con archivos corruptos  
+- el uso de usuario y password  diferente a los especificados  
+ 
+  
+Software y estándares para la Web  
+Grado en Ingeniería Informática del Software  
+Página 14 de 14 
+ Anexo 1. Listado de las 50 Provincias  de España    
+CODIGO  PROVINCIA  
+1 Álava  
+2 Albacete  
+3 Alicante  
+4 Almería  
+5 Asturias  
+6 Ávila  
+7 Badajoz  
+8 Baleares  
+9 Barcelona  
+10 Burgos  
+11 Cáceres  
+12 Cádiz  
+13 Cantabria  
+14 Castellón  
+15 Ciudad Real  
+16 Córdoba  
+17 La Coruña  
+18 Cuenca  
+19 Gerona  
+20 Granada  
+21 Guadalajara  
+22 Guipúzcoa  
+23 Huelva  
+24 Huesca  
+25 Jaén  
+26 León  
+27 Lérida  
+28 Lugo  
+29 Madrid  
+30 Málaga  
+31 Murcia  
+32 Navarra  
+33 Orense  
+34 Palencia  
+35 Las Palmas  
+36 Pontevedra  
+37 La Rioja  
+38 Salamanca  
+39 Segovia  
+40 Sevilla  
+41 Soria  
+42 Tarragona  
+43 Santa Cruz de Tenerife  
+44 Teruel  
+45 Toledo  
+46 Valencia  
+47 Valladolid  
+48 Vizcaya  
+49 Zamora  
+50 Zaragoza  
+ 

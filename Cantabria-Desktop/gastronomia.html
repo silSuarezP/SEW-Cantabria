@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastronomía</title>
+    <link rel="stylesheet" href="estilo/estilo.css">
+    <link rel="stylesheet" href="estilo/layout.css">
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">Turismo en Cantabria</a></h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="gastronomia.html" class="activo">Gastronomía</a></li>
+            <li><a href="rutas.html">Rutas</a></li>
+            <li><a href="meteorologia.html">Meteorología</a></li>
+            <li><a href="juego.html">Juego</a></li>
+            <li><a href="php/reservas.php">Reservas</a></li>
+            <li><a href="ayuda.html">Ayuda</a></li>
+        </ul>
+    </nav>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li>Gastronomía</li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <article>
+                <h2>Delicias de Cantabria</h2>
+                <p>La gastronomía cántabra es rica y variada, destacando por la frescura de los productos de la mar y la
+                    contundencia de las carnes y guisos de sus valles.</p>
+
+                <h3>Elaboración de un Cocido Montañés</h3>
+                <ol>
+                    <li>Poner a remojo la alubia blanca la noche anterior.</li>
+                    <li>Cocer a fuego lento las alubias junto con la berza picada.</li>
+                    <li>Añadir el compango (chorizo, morcilla, tocino y costilla).</li>
+                </ol>
+
+                <h3>Lista de Postres Típicos</h3>
+                <ul>
+                    <li>Sobaos Pasiegos</li>
+                    <li>Quesada Pasiega</li>
+                    <li>Frisuelos (y otros postres de sartén)
+                        <ul>
+                            <li>Corbatas de Unquera</li>
+                            <li>Polkas de Torrelavega</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3>Glosario de Ingredientes</h3>
+                <dl>
+                    <dt>Alubia Blanca</dt>
+                    <dd>Legumbre base del tradicional cocido montañés, suave y mantecosa.</dd>
+                    <dt>Sobao</dt>
+                    <dd>Bizcocho enriquecido con mantequilla pasiega, tradicional de los valles del Pas.</dd>
+                    <dt>Orujo</dt>
+                    <dd>Aguardiente obtenido por destilación de los hollejos de la uva, típico de Liébana.</dd>
+                </dl>
+
+                <table id="tabla-datos-gastronomia">
+                    <caption>Valores Nutricionales de los Platos</caption>
+                    <thead>
+                        <tr>
+                            <th id="col-plato" scope="col">Plato Típico</th>
+                            <th id="col-kcal" scope="col">
+                                <label for="chk-kcal" style="display:none;">Información adicional</label>
+                                <input type="checkbox" id="chk-kcal" style="display:none;">
+                                Calorías Aprox. (kcal/100g)
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th id="row-cocido" scope="row">Cocido Montañés</th>
+                            <td headers="row-cocido col-kcal">150</td>
+                        </tr>
+                        <tr>
+                            <th id="row-quesada" scope="row">Quesada Pasiega</th>
+                            <td headers="row-quesada col-kcal">320</td>
+                        </tr>
+                        <tr>
+                            <th id="row-sobao" scope="row">Sobao Pasiego</th>
+                            <td headers="row-sobao col-kcal">380</td>
+                        </tr>
+                        <tr>
+                            <th id="row-sorropotun" scope="row">Sorropotún</th>
+                            <td headers="row-sorropotun col-kcal">110</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <article>
+                <h2>Multimedia Gastronómica</h2>
+                <p>Nuestra gastronomía en imágenes, vídeo y explicaciones en audio.</p>
+
+                <h3>El plato estrella</h3>
+                <img src="multimedia/cocido.jpg" alt="Plato de cocido montañés humeante">
+
+                <h3>Preparación Tradicional</h3>
+                <video controls preload="metadata">
+                    <source src="multimedia/video_cocido.mp4" type="video/mp4">
+                    <source src="multimedia/video_cocido.webm" type="video/webm">
+                    Tu navegador no soporta el elemento de vídeo.
+                </video>
+
+                <h3>Sonidos del Mercado</h3>
+                <audio controls>
+                    <source src="multimedia/audio_mercado.mp3" type="audio/mpeg">
+                    <source src="multimedia/audio_mercado.ogg" type="audio/ogg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Turismo Cantabria - Silvia Suárez Prendes</p>
+    </footer>
+</body>
+
+</html>

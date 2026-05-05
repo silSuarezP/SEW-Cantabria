@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Ruta del Faro del Caballo</name>
+    <Placemark>
+      <name>Ruta del Faro del Caballo</name>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -3.447558,43.442805,15.0
+          -3.447558,43.442805,15.0
+          -3.440211,43.448512,125.0
+          -3.435112,43.450125,210.0
+          -3.428511,43.451992,185.0
+          -3.427811,43.452312,5.0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

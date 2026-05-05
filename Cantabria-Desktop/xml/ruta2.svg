@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <text x="400.0" y="30" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Perfil de Elevación: Parque Geológico Costa Quebrada</text>
+    <!-- Ejes -->
+    <polyline points="50,50 50,350 750,350" style="fill:none;stroke:black;stroke-width:2" />
+    <!-- Escala -->
+    <text x="40" y="50" text-anchor="end" font-family="Arial" font-size="12">45 m</text>
+    <text x="40" y="350" text-anchor="end" font-family="Arial" font-size="12">0 m</text>
+    <text x="750" y="370" text-anchor="middle" font-family="Arial" font-size="12">5600 m</text>
+    <text x="50" y="370" text-anchor="middle" font-family="Arial" font-size="12">0 m</text>
+    <!-- Polilínea -->
+    <polyline points="50.0,350 50.0,283.33333333333337 50.0,283.33333333333337 187.5,50.0 287.5,316.6666666666667 474.99999999999994,183.33333333333331 750.0,336.6666666666667 750.0,350 50.0,350" style="fill:#38bdf8;stroke:#0a2524;stroke-width:2;opacity:0.7" />
+    <circle cx="50.0" cy="283.33333333333337" r="4" fill="red" />
+    <text x="50.0" y="273.33333333333337" font-family="Arial" font-size="10" transform="rotate(-45 50.0,273.33333333333337)">Inicio</text>
+    <circle cx="50.0" cy="283.33333333333337" r="4" fill="red" />
+    <text x="50.0" y="273.33333333333337" font-family="Arial" font-size="10" transform="rotate(-45 50.0,273.33333333333337)">Playa de la Arnia</text>
+    <circle cx="187.5" cy="50.0" r="4" fill="red" />
+    <text x="187.5" y="40.0" font-family="Arial" font-size="10" transform="rotate(-45 187.5,40.0)">Mirador de Portio</text>
+    <circle cx="287.5" cy="316.6666666666667" r="4" fill="red" />
+    <text x="287.5" y="306.6666666666667" font-family="Arial" font-size="10" transform="rotate(-45 287.5,306.6666666666667)">Playa de Cerrias</text>
+    <circle cx="474.99999999999994" cy="183.33333333333331" r="4" fill="red" />
+    <text x="474.99999999999994" y="173.33333333333331" font-family="Arial" font-size="10" transform="rotate(-45 474.99999999999994,173.33333333333331)">Urros de Liencres</text>
+    <circle cx="750.0" cy="336.6666666666667" r="4" fill="red" />
+    <text x="750.0" y="326.6666666666667" font-family="Arial" font-size="10" transform="rotate(-45 750.0,326.6666666666667)">Playa de Valdearenas</text>
+  </g>
+</svg>

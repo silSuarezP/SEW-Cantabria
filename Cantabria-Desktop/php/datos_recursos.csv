@@ -1,0 +1,6 @@
+id,categoria_id,nombre,descripcion,ocupacion_max,fecha_inicio,fecha_fin,precio
+1,1,Cueva del Soplao,Visita guiada a la cavidad geológica,50,2026-06-01 10:00:00,2026-06-01 12:00:00,15.00
+2,2,Ruta en 4x4 Picos de Europa,Ascenso en vehículo todoterreno al teleférico de Fuente Dé,10,2026-07-15 09:00:00,2026-07-15 14:00:00,35.00
+3,1,Neocueva de Altamira,Entrada reducida al Museo Nacional y Centro de Investigación,30,2026-05-10 11:00:00,2026-05-10 13:00:00,3.00
+4,4,Menú Cocido Montañés VIP,Degustación en restaurante tradicional en Bárcena Mayor,20,2026-05-20 14:00:00,2026-05-20 16:30:00,25.50
+5,3,Noche en Cabaña Pasiega,Disfruta de la tranquilidad del valle del Pas con desayuno,4,2026-08-01 16:00:00,2026-08-02 12:00:00,85.00

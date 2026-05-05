@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Vía Verde del Pas</name>
+    <Placemark>
+      <name>Vía Verde del Pas</name>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -3.821051,43.398511,5.0
+          -3.821051,43.398511,5.0
+          -3.835102,43.361521,65.0
+          -3.840215,43.342152,80.0
+          -3.965011,43.300511,95.0
+          -3.921001,43.205112,140.0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

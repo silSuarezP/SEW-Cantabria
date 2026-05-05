@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rutas SYSTEM "rutas.dtd">
+<rutas xmlns="http://www.turismocantabria.es/rutas" 
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+       xsi:schemaLocation="http://www.turismocantabria.es/rutas rutas.xsd">
+    
+    <!-- Ruta 1: Faro del Caballo -->
+    <ruta>
+        <nombre>Ruta del Faro del Caballo</nombre>
+        <tipo>Paisajística y Senderismo</tipo>
+        <transporte>A pie</transporte>
+        <fecha>2026-06-15</fecha>
+        <hora>09:30:00</hora>
+        <duracion>4 horas</duracion>
+        <agencia>Turismo Santoña</agencia>
+        <descripcion>Impresionante ruta bordeando la costa del Monte Buciero en Santoña, terminando con el famoso descenso de casi 700 escalones hacia el Faro del Caballo.</descripcion>
+        <adecuada_para>Personas en buena forma física y sin vértigo</adecuada_para>
+        <lugar_inicio>Fuerte de San Martín</lugar_inicio>
+        <direccion_inicio>Paseo Marítimo s/n, Santoña</direccion_inicio>
+        <coordenadas_inicio>
+            <longitud>-3.447558</longitud>
+            <latitud>43.442805</latitud>
+            <altitud>15.0</altitud>
+        </coordenadas_inicio>
+        <referencias>
+            <referencia>https://turismodecantabria.com/</referencia>
+            <referencia>https://es.wikipedia.org/wiki/Faro_del_Caballo</referencia>
+            <referencia>https://santoña.es/turismo</referencia>
+        </referencias>
+        <recomendacion>9</recomendacion>
+        <hitos>
+            <hito>
+                <nombre>Fuerte de San Martín</nombre>
+                <descripcion>Primera fortificación que vigilaba la entrada de la bahía de Santoña.</descripcion>
+                <coordenadas>
+                    <longitud>-3.447558</longitud>
+                    <latitud>43.442805</latitud>
+                    <altitud>15.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">0.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Mirador de la Virgen</nombre>
+                <descripcion>Magníficas vistas de la bahía y la playa de Berria.</descripcion>
+                <coordenadas>
+                    <longitud>-3.440211</longitud>
+                    <latitud>43.448512</latitud>
+                    <altitud>125.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">1200.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Cruce de caminos Buciero</nombre>
+                <descripcion>Intersección en el bosque de encinas donde comienza el camino angosto.</descripcion>
+                <coordenadas>
+                    <longitud>-3.435112</longitud>
+                    <latitud>43.450125</latitud>
+                    <altitud>210.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">850.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Inicio Escaleras</nombre>
+                <descripcion>Punto donde comienzan los abruptos 682 escalones tallados en la roca.</descripcion>
+                <coordenadas>
+                    <longitud>-3.428511</longitud>
+                    <latitud>43.451992</latitud>
+                    <altitud>185.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">900.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Faro del Caballo</nombre>
+                <descripcion>Antiguo faro inactivo situado al nivel del mar, con aguas cristalinas ideales para un baño en verano.</descripcion>
+                <coordenadas>
+                    <longitud>-3.427811</longitud>
+                    <latitud>43.452312</latitud>
+                    <altitud>5.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">300.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+        </hitos>
+        <planimetria>ruta1.kml</planimetria>
+        <altimetria>ruta1.svg</altimetria>
+    </ruta>
+
+    <!-- Ruta 2: Costa Quebrada -->
+    <ruta>
+        <nombre>Parque Geológico Costa Quebrada</nombre>
+        <tipo>Geológica y Paisajística</tipo>
+        <transporte>A pie</transporte>
+        <fecha>2026-07-20</fecha>
+        <hora>10:00:00</hora>
+        <duracion>3 horas</duracion>
+        <agencia>NaturATur</agencia>
+        <descripcion>Recorrido por los impresionantes acantilados y formaciones rocosas (Urros) esculpidas por el mar Cantábrico a lo largo de millones de años.</descripcion>
+        <adecuada_para>Familias y aficionados a la fotografía</adecuada_para>
+        <lugar_inicio>Playa de la Arnia</lugar_inicio>
+        <direccion_inicio>Barrio La Arnia, Piélagos</direccion_inicio>
+        <coordenadas_inicio>
+            <longitud>-3.896752</longitud>
+            <latitud>43.473528</latitud>
+            <altitud>10.0</altitud>
+        </coordenadas_inicio>
+        <referencias>
+            <referencia>http://www.parquegeologicocostaquebrada.com/</referencia>
+            <referencia>https://turismopiélagos.com/</referencia>
+            <referencia>https://es.wikipedia.org/wiki/Costa_Quebrada</referencia>
+        </referencias>
+        <recomendacion>10</recomendacion>
+        <hitos>
+            <hito>
+                <nombre>Playa de la Arnia</nombre>
+                <descripcion>Espectacular playa flanqueada por estratos rocosos verticales.</descripcion>
+                <coordenadas>
+                    <longitud>-3.896752</longitud>
+                    <latitud>43.473528</latitud>
+                    <altitud>10.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">0.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+                <galeria_videos>
+                    <video>../multimedia/video.mp4</video>
+                </galeria_videos>
+            </hito>
+            <hito>
+                <nombre>Mirador de Portio</nombre>
+                <descripcion>Punto elevado para observar la furia de las olas contra los farallones.</descripcion>
+                <coordenadas>
+                    <longitud>-3.905102</longitud>
+                    <latitud>43.471201</latitud>
+                    <altitud>45.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">1100.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Playa de Cerrias</nombre>
+                <descripcion>Pequeña cala de arena dorada rodeada de rocas afiladas.</descripcion>
+                <coordenadas>
+                    <longitud>-3.910542</longitud>
+                    <latitud>43.469501</latitud>
+                    <altitud>5.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">800.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Urros de Liencres</nombre>
+                <descripcion>Formaciones rocosas aisladas en el mar que recuerdan a castillos sumergidos.</descripcion>
+                <coordenadas>
+                    <longitud>-3.921105</longitud>
+                    <latitud>43.468112</latitud>
+                    <altitud>25.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">1500.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Playa de Valdearenas</nombre>
+                <descripcion>Fin de la ruta, un extenso arenal con dunas majestuosas.</descripcion>
+                <coordenadas>
+                    <longitud>-3.940501</longitud>
+                    <latitud>43.456201</latitud>
+                    <altitud>2.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="metros">2200.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+        </hitos>
+        <planimetria>ruta2.kml</planimetria>
+        <altimetria>ruta2.svg</altimetria>
+    </ruta>
+
+    <!-- Ruta 3: Vía Verde del Pas -->
+    <ruta>
+        <nombre>Vía Verde del Pas</nombre>
+        <tipo>Familiar e Histórica</tipo>
+        <transporte>Bicicleta</transporte>
+        <fecha>2026-05-01</fecha>
+        <hora>11:00:00</hora>
+        <duracion>2 horas</duracion>
+        <agencia>Cantabria Infinita Activa</agencia>
+        <descripcion>Agradable paseo en bicicleta siguiendo el antiguo trazado del ferrocarril Astillero-Ontaneda por el valle del río Pas.</descripcion>
+        <adecuada_para>Personas de todas las edades, cicloturistas</adecuada_para>
+        <lugar_inicio>Astillero (Parque de la Cantábrica)</lugar_inicio>
+        <direccion_inicio>Calle Industria s/n, El Astillero</direccion_inicio>
+        <coordenadas_inicio>
+            <longitud>-3.821051</longitud>
+            <latitud>43.398511</latitud>
+            <altitud>5.0</altitud>
+        </coordenadas_inicio>
+        <referencias>
+            <referencia>https://www.viasverdes.com/</referencia>
+            <referencia>https://cantabriarural.com/</referencia>
+            <referencia>https://es.wikipedia.org/wiki/Via_Verde_del_Pas</referencia>
+        </referencias>
+        <recomendacion>8</recomendacion>
+        <hitos>
+            <hito>
+                <nombre>Astillero</nombre>
+                <descripcion>Inicio de la ruta cerca de la ría de Solía.</descripcion>
+                <coordenadas>
+                    <longitud>-3.821051</longitud>
+                    <latitud>43.398511</latitud>
+                    <altitud>5.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="km">0.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Parque de la Naturaleza de Cabárceno</nombre>
+                <descripcion>Paso junto a este espectacular parque en una antigua mina de hierro.</descripcion>
+                <coordenadas>
+                    <longitud>-3.835102</longitud>
+                    <latitud>43.361521</latitud>
+                    <altitud>65.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="km">5.5</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Puente de Liérganes</nombre>
+                <descripcion>Intersección ferroviaria con panorámicas del pueblo de Liérganes.</descripcion>
+                <coordenadas>
+                    <longitud>-3.840215</longitud>
+                    <latitud>43.342152</latitud>
+                    <altitud>80.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="km">3.2</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Balneario de Puente Viesgo</nombre>
+                <descripcion>Famoso centro de aguas termales en el corazón del río Pas.</descripcion>
+                <coordenadas>
+                    <longitud>-3.965011</longitud>
+                    <latitud>43.300511</latitud>
+                    <altitud>95.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="km">14.5</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+            <hito>
+                <nombre>Ontaneda</nombre>
+                <descripcion>Final del recorrido. Famoso por sus quesadas y sobaos para reponer fuerzas.</descripcion>
+                <coordenadas>
+                    <longitud>-3.921001</longitud>
+                    <latitud>43.205112</latitud>
+                    <altitud>140.0</altitud>
+                </coordenadas>
+                <distancia_anterior unidades="km">11.0</distancia_anterior>
+                <galeria_fotografias>
+                    <fotografia>../multimedia/cocido.jpg</fotografia>
+                </galeria_fotografias>
+            </hito>
+        </hitos>
+        <planimetria>ruta3.kml</planimetria>
+        <altimetria>ruta3.svg</altimetria>
+    </ruta>
+
+</rutas>

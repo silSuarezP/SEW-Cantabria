@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <text x="400.0" y="30" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Perfil de Elevación: Ruta del Faro del Caballo</text>
+    <!-- Ejes -->
+    <polyline points="50,50 50,350 750,350" style="fill:none;stroke:black;stroke-width:2" />
+    <!-- Escala -->
+    <text x="40" y="50" text-anchor="end" font-family="Arial" font-size="12">210 m</text>
+    <text x="40" y="350" text-anchor="end" font-family="Arial" font-size="12">0 m</text>
+    <text x="750" y="370" text-anchor="middle" font-family="Arial" font-size="12">3250 m</text>
+    <text x="50" y="370" text-anchor="middle" font-family="Arial" font-size="12">0 m</text>
+    <!-- Polilínea -->
+    <polyline points="50.0,350 50.0,328.57142857142856 50.0,328.57142857142856 308.46153846153845,171.42857142857142 491.53846153846155,50.0 685.3846153846154,85.71428571428572 750.0,342.85714285714283 750.0,350 50.0,350" style="fill:#38bdf8;stroke:#0a2524;stroke-width:2;opacity:0.7" />
+    <circle cx="50.0" cy="328.57142857142856" r="4" fill="red" />
+    <text x="50.0" y="318.57142857142856" font-family="Arial" font-size="10" transform="rotate(-45 50.0,318.57142857142856)">Inicio</text>
+    <circle cx="50.0" cy="328.57142857142856" r="4" fill="red" />
+    <text x="50.0" y="318.57142857142856" font-family="Arial" font-size="10" transform="rotate(-45 50.0,318.57142857142856)">Fuerte de San Martín</text>
+    <circle cx="308.46153846153845" cy="171.42857142857142" r="4" fill="red" />
+    <text x="308.46153846153845" y="161.42857142857142" font-family="Arial" font-size="10" transform="rotate(-45 308.46153846153845,161.42857142857142)">Mirador de la Virgen</text>
+    <circle cx="491.53846153846155" cy="50.0" r="4" fill="red" />
+    <text x="491.53846153846155" y="40.0" font-family="Arial" font-size="10" transform="rotate(-45 491.53846153846155,40.0)">Cruce de caminos Buciero</text>
+    <circle cx="685.3846153846154" cy="85.71428571428572" r="4" fill="red" />
+    <text x="685.3846153846154" y="75.71428571428572" font-family="Arial" font-size="10" transform="rotate(-45 685.3846153846154,75.71428571428572)">Inicio Escaleras</text>
+    <circle cx="750.0" cy="342.85714285714283" r="4" fill="red" />
+    <text x="750.0" y="332.85714285714283" font-family="Arial" font-size="10" transform="rotate(-45 750.0,332.85714285714283)">Faro del Caballo</text>
+  </g>
+</svg>

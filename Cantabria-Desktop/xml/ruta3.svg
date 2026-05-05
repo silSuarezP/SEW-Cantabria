@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <text x="400.0" y="30" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Perfil de Elevación: Vía Verde del Pas</text>
+    <!-- Ejes -->
+    <polyline points="50,50 50,350 750,350" style="fill:none;stroke:black;stroke-width:2" />
+    <!-- Escala -->
+    <text x="40" y="50" text-anchor="end" font-family="Arial" font-size="12">140 m</text>
+    <text x="40" y="350" text-anchor="end" font-family="Arial" font-size="12">0 m</text>
+    <text x="750" y="370" text-anchor="middle" font-family="Arial" font-size="12">34200 m</text>
+    <text x="50" y="370" text-anchor="middle" font-family="Arial" font-size="12">0 m</text>
+    <!-- Polilínea -->
+    <polyline points="50.0,350 50.0,339.2857142857143 50.0,339.2857142857143 162.57309941520467,210.71428571428572 228.0701754385965,178.57142857142858 524.8538011695906,146.42857142857142 750.0,50.0 750.0,350 50.0,350" style="fill:#38bdf8;stroke:#0a2524;stroke-width:2;opacity:0.7" />
+    <circle cx="50.0" cy="339.2857142857143" r="4" fill="red" />
+    <text x="50.0" y="329.2857142857143" font-family="Arial" font-size="10" transform="rotate(-45 50.0,329.2857142857143)">Inicio</text>
+    <circle cx="50.0" cy="339.2857142857143" r="4" fill="red" />
+    <text x="50.0" y="329.2857142857143" font-family="Arial" font-size="10" transform="rotate(-45 50.0,329.2857142857143)">Astillero</text>
+    <circle cx="162.57309941520467" cy="210.71428571428572" r="4" fill="red" />
+    <text x="162.57309941520467" y="200.71428571428572" font-family="Arial" font-size="10" transform="rotate(-45 162.57309941520467,200.71428571428572)">Parque de la Naturaleza de Cabárceno</text>
+    <circle cx="228.0701754385965" cy="178.57142857142858" r="4" fill="red" />
+    <text x="228.0701754385965" y="168.57142857142858" font-family="Arial" font-size="10" transform="rotate(-45 228.0701754385965,168.57142857142858)">Puente de Liérganes</text>
+    <circle cx="524.8538011695906" cy="146.42857142857142" r="4" fill="red" />
+    <text x="524.8538011695906" y="136.42857142857142" font-family="Arial" font-size="10" transform="rotate(-45 524.8538011695906,136.42857142857142)">Balneario de Puente Viesgo</text>
+    <circle cx="750.0" cy="50.0" r="4" fill="red" />
+    <text x="750.0" y="40.0" font-family="Arial" font-size="10" transform="rotate(-45 750.0,40.0)">Ontaneda</text>
+  </g>
+</svg>
